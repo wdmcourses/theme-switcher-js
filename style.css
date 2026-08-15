@@ -1,0 +1,25 @@
+* { font-family: sans-serif }
+.container { padding: 10px 0 }
+hr { opacity: .1 }
+blockquote { padding: 15px; border-radius: 6px }
+
+.toggler-light button::before { content: '🔅' }
+.toggler-dark button::before { content: '🌙' }
+
+[data-mode] {
+  display: inline-block;
+  cursor: pointer;
+  border-radius: 6px;
+  padding: .6rem 1rem;
+}
+[data-mode].active {
+  background-color: orange;
+  color: #fff;
+}
+
+.light blockquote {
+  background: lightblue;
+}
+.dark blockquote {
+  background: orange;
+}

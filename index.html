@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html style="color-scheme: light dark;">
+
+<head>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap-grid.min.css">
+
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="row">
+      <div class="col-10 col-sm-6">
+        <span data-mode="light">Light</span>
+        <span data-mode="dark">Dark</span>
+        <span data-mode="auto">Auto</span>
+      </div>
+      <div class="col-2 col-sm-6 d-flex flex-column align-items-end justify-content-center">
+        <div class="toggler"><button></button></div>
+      </div>
+    </div>
+  </div>
+  <hr><br>
+
+  <blockquote>Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi et, autem dignissimos perspiciatis illum dicta, ducimus error aliquid minima iusto facere? Minima repudiandae sint tempore, nobis aut necessitatibus esse voluptas!</blockquote><br>
+
+  <div class="d-flex flex-column align-items-center">
+    <button onclick="localStorage.clear(); location.reload();">Clear localStorage 🧹</button>
+  </div>
+
+
+</body>
+</html>
